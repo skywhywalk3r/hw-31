@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Портфоліо – WebStudio</title>
+  <link rel="stylesheet" href="./css/main.min.css" />
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header__container">
+    <a href="index.html" class="logo header__logo">
+      <span class="logo__accent">Web</span>Studio
+    </a>
+
+    <nav class="nav header__nav">
+      <ul class="nav__list">
+        <li class="nav__item">
+          <a href="index.html" class="nav__link">Студія</a>
+        </li>
+        <li class="nav__item">
+          <a href="portfolio.html" class="nav__link nav__link--active">Портфоліо</a>
+        </li>
+        <li class="nav__item">
+          <a href="#" class="nav__link">Контакти</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="contacts header__contacts">
+      <a href="mailto:info@devstudio.com" class="contacts__link">info@devstudio.com</a>
+      <a href="tel:+380961111111" class="contacts__link">+38 096 111 11 11</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <!-- PORTFOLIO -->
+  <section class="portfolio">
+    <div class="container">
+
+      <!-- FILTER -->
+      <ul class="portfolio-filter">
+        <li class="portfolio-filter__item">
+          <button type="button" class="portfolio-filter__button portfolio-filter__button--active">
+            Усі
+          </button>
+        </li>
+        <li class="portfolio-filter__item">
+          <button type="button" class="portfolio-filter__button">Веб-сайти</button>
+        </li>
+        <li class="portfolio-filter__item">
+          <button type="button" class="portfolio-filter__button">Додатки</button>
+        </li>
+        <li class="portfolio-filter__item">
+          <button type="button" class="portfolio-filter__button">Дизайн</button>
+        </li>
+        <li class="portfolio-filter__item">
+          <button type="button" class="portfolio-filter__button">Маркетинг</button>
+        </li>
+      </ul>
+
+      <!-- GRID -->
+      <div class="portfolio-grid">
+
+        <article class="portfolio-card">
+          <img src="./images/techocrack.webp" alt="Технокряк" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Технокряк</h2>
+            <p class="portfolio-card__category">Веб-сайт</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/basketball.webp" alt="New Orlean vs Golden Star" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">New Orlean vs Golden Star</h2>
+            <p class="portfolio-card__category">Дизайн</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/seafood.webp" alt="Seafood" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Ресторан Seafood</h2>
+            <p class="portfolio-card__category">Додаток</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/headphones.webp" alt="Prime" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Проєкт Prime</h2>
+            <p class="portfolio-card__category">Маркетинг</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/boxes.webp" alt="Boxes" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Проєкт Boxes</h2>
+            <p class="portfolio-card__category">Додаток</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/monitor.webp" alt="Inspiration has no Borders" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Inspiration has no Borders</h2>
+            <p class="portfolio-card__category">Веб-сайт</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/book.webp" alt="Limited Edition" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Limited Edition</h2>
+            <p class="portfolio-card__category">Дизайн</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/tag.webp" alt="LAB" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Проєкт LAB</h2>
+            <p class="portfolio-card__category">Маркетинг</p>
+          </div>
+        </article>
+
+        <article class="portfolio-card">
+          <img src="./images/businesss.webp" alt="Growing Business" class="portfolio-card__image" />
+          <div class="portfolio-card__content">
+            <h2 class="portfolio-card__title">Growing Business</h2>
+            <p class="portfolio-card__category">Додаток</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container footer__container">
+
+    <div class="footer__address">
+      <a href="index.html" class="logo footer__logo">
+        <span class="logo__accent">Web</span>Studio
+      </a>
+      <p class="footer__text">м. Київ, пр-т Лесі Українки, 26</p>
+      <a href="mailto:info@devstudio.com" class="footer__contact">info@devstudio.com</a>
+      <a href="tel:+380961111111" class="footer__contact">+38 096 111 11 11</a>
+    </div>
+
+    <div class="footer__subscribe">
+      <p class="footer__title">Підпишіться на розсилку</p>
+      <form class="subscribe">
+        <input type="email" class="subscribe__input" placeholder="E-mail" />
+        <button type="submit" class="button button--secondary subscribe__button">
+          Підписатися
+        </button>
+      </form>
+    </div>
+
+  </div>
+</footer>
+
+</body>
+</html>

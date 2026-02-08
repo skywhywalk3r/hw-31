@@ -1,0 +1,12 @@
+.hero {
+  background-color: $color-dark;
+  text-align: center;
+  padding: 200px 0;
+
+  &__title {
+    color: $color-light;
+    font-size: 44px;
+    font-weight: 900;
+    margin-bottom: 30px;
+  }
+}

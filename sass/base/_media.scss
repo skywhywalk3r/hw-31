@@ -1,0 +1,19 @@
+@media (max-width: 980px) {
+  .features {
+    flex-direction: column;
+  }
+
+  .team-card {
+    max-width: 320px;
+  }
+}
+
+@media (max-width: 520px) {
+  .header-container {
+    flex-direction: column;
+  }
+
+  .team-list {
+    flex-direction: column;
+  }
+}

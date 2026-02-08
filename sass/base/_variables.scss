@@ -1,0 +1,50 @@
+$color-primary: #2196f3;
+$color-secondary: #2f303a;
+$color-accent: #188ce8;
+
+$color-text-main: #212121;
+$color-text-secondary: #757575;
+$color-white: #ffffff;
+$color-black: #000000;
+
+$font-main: 'Roboto', sans-serif;
+$font-logo: 'Raleway', sans-serif;
+
+$container-width: 1200px;
+
+$transition-main: 250ms cubic-bezier(0.4, 0, 0.2, 1);
+
+body {
+  font-family: $font-main;
+  color: $color-text-main;
+}
+@use './variables' as v;
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: v.$font-main;
+  color: v.$color-text-main;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+

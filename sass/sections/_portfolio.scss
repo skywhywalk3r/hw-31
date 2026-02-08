@@ -1,0 +1,43 @@
+.portfolio-filter {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-bottom: 50px;
+
+  &__button {
+    padding: 6px 22px;
+    border-radius: 4px;
+    border: none;
+    cursor: pointer;
+    background-color: #f5f4fa;
+
+    &--active,
+    &:hover {
+      background-color: $color-primary;
+      color: $color-light;
+    }
+  }
+}
+
+.portfolio-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.portfolio-card {
+  border: 1px solid $color-border;
+  transition: box-shadow $transition-main;
+
+  &:hover {
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.16);
+  }
+
+  &__content {
+    padding: 20px 24px;
+  }
+
+  &__category {
+    color: $color-text-secondary;
+  }
+}

@@ -1,0 +1,114 @@
+.backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 100;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.4);
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: opacity 250ms ease, visibility 250ms ease;
+
+  &.is-hidden {
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+  }
+
+  &:target {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
+
+.modal {
+  position: relative;
+  width: 528px;
+  padding: 40px;
+  background: #ffffff;
+  border-radius: 4px;
+
+  &-title {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 20px;
+  }
+
+  &-close {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid #0000001a;
+    background: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+    text-decoration: none;
+    color: #000;
+    font-size: 20px;
+
+    &:hover {
+      background: #f5f4fa;
+    }
+  }
+
+  &-label {
+    display: block;
+    margin-bottom: 10px;
+    font-size: 12px;
+  }
+
+  &-input,
+  &-textarea {
+    width: 100%;
+    margin-top: 4px;
+    padding: 10px;
+    border: 1px solid #21212133;
+    border-radius: 4px;
+
+    &:hover {
+      border-color: var(--blue);
+    }
+  }
+
+  &-textarea {
+    height: 100px;
+  }
+
+  &-checkbox {
+    display: block;
+    margin: 20px 0;
+    font-size: 14px;
+  }
+
+  &-btn {
+    display: block;
+    margin: 0 auto;
+    padding: 10px 32px;
+
+    background: var(--blue);
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+    &:hover {
+      background: #188ce8;
+    }
+  }
+}

@@ -1,0 +1,69 @@
+.header {
+  border-bottom: 1px solid $color-border;
+
+  &__container {
+    display: flex;
+    align-items: center;
+  }
+}
+
+.logo {
+  font-family: $font-logo;
+  font-size: 26px;
+  font-weight: 700;
+
+  &__accent {
+    color: $color-primary;
+  }
+}
+
+.nav {
+  margin-left: 93px;
+
+  &__list {
+    display: flex;
+    gap: 50px;
+  }
+
+  &__link {
+    position: relative;
+    padding: 32px 0;
+    font-weight: 500;
+    transition: color $transition-main;
+
+    &:hover,
+    &:focus {
+      color: $color-primary;
+    }
+
+    &--active {
+      color: $color-primary;
+
+      &::after {
+        content: '';
+        position: absolute;
+        bottom: -1px;
+        left: 0;
+        width: 100%;
+        height: 4px;
+        background-color: $color-primary;
+        border-radius: 2px;
+      }
+    }
+  }
+}
+
+.contacts {
+  margin-left: auto;
+  display: flex;
+  gap: 30px;
+
+  &__link {
+    font-weight: 500;
+    color: $color-text-secondary;
+
+    &:hover {
+      color: $color-primary;
+    }
+  }
+}
